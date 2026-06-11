@@ -1,0 +1,28 @@
+body {
+  padding: 20px;
+  font-family: Arial;
+}
+
+#search-box {
+  width: 300px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.countries-list {
+  padding: 0;
+  list-style: none;
+}
+
+.country-item {
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  display: flex;
+}
+
+.country-card img {
+  margin: 10px 0;
+  display: block;
+}
+/*# sourceMappingURL=REST API.3a01df49.css.map */
